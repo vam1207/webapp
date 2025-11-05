@@ -1,6 +1,6 @@
 <html>
 <body>
-<h2><%= "Hello World!" %></h2>
+<h2><%= "Hello World! Hai" %></h2>
 <h3><%= "This is Maven Webapp" %></h3>
 </body>
 </html>
